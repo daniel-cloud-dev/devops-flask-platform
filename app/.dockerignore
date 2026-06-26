@@ -1,0 +1,11 @@
+node_modules/
+venv/
+env/
+target/
+build/
+dist/
+.env
+.git
+.gitignore
+.dockerignore
+Dockerfile
